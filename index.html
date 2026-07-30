@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MobRank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+  <div class="logo">MobRank</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#">Segments</a></li>
+    <li><a href="#">About</a></li>
+  </ul>
+</nav>
+
+
+  <h1><h1>MobRank – Smart Picks by Price Segment</h1>
+  <p class="update-note">
+MobRank recommendations are updated regularly. As new smartphones launch every month, 
+our best picks may change based on the latest specifications, performance, and value.
+</p>
+
+  <p style="color: #aaa; margin-top: -10px;">
+Curated best smartphones for every price range.
+</p>
+
+
+  <div class="controls">
+  <select id="segment" onchange="filterPhones()">
+    <option value="20-25">₹20K - ₹25K</option>
+    <option value="25-30">₹25K - ₹30K</option>
+    <option value="30-40">₹30K - ₹40K</option>
+  </select>
+</div>
+
+
+  <div id="results"></div>
+
+  <!-- Modal -->
+  <div id="modal" 
+       style="display:none; position:fixed; top:0; left:0; 
+       width:100%; height:100%; background:rgba(0,0,0,0.8);">
+    
+    <div style="background:#222; width:420px; margin:80px auto; 
+                padding:20px; border-radius:12px; color:white; 
+                position:relative;">
+      
+      <span onclick="closeModal()" 
+            style="position:absolute; top:10px; right:15px; 
+            cursor:pointer; font-size:22px;">❌</span>
+
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
